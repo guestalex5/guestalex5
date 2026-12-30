@@ -37,6 +37,4 @@ I sit in the space between business strategy and technical execution. Over 10+ y
 
 ---
 
-### Connect
-* **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-* **Email:** Guestalex5@gmail.com
+
